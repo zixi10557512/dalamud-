@@ -1,5 +1,4 @@
-# 最终幻想XIV 卫月插件仓库分享
-不对任何自动化，底裤挂造成的任何后果负责，仅整理。
+# 最终幻想XIV 卫月插件仓库分析
 
 ---
 首先第一步，就是换上橙月，链接：https://github.com/AtmoOmen/FFXIVQuickLauncher/releases/tag/1.3.3
@@ -88,11 +87,6 @@
 
 ---
 
-### https://raw.githubusercontent.com/Nik-Potokar/MyDalamudPlugins/main/pluginmaster.json
-
-*此仓库未发现插件*
-
----
 
 ### https://raw.githubusercontent.com/Small-Miao/DalamudPlugins/main/pluginmaster.json
 
