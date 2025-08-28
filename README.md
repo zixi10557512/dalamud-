@@ -1,7 +1,7 @@
 # 最终幻想XIV 卫月插件仓库分析
 
 ---
-首先第一步，就是换上橙月，链接：https://github.com/AtmoOmen/FFXIVQuickLauncher/releases/tag/1.3.3
+首先第一步，就是换上橙月，链接：https://github.com/AtmoOmen/FFXIVQuickLauncher/releases/
 如果实在劝不住，就非得蓝月，那只能在 https://gp.xuolu.com/love.json 这个插件库里找到插件FuckDalamudCN解ban。
 
 ---
